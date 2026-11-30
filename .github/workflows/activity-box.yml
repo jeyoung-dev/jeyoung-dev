@@ -20,5 +20,5 @@ jobs:
         run: npx github-activity-box@0
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
-          GH_USERNAME: jeyoung_dev
+          GH_USERNAME: jeyoung-dev
           GIST_ID: c562aaa7bd9d2528e2bd40df098e877a
